@@ -604,7 +604,6 @@ export default function BirthdayAnne() {
           overflow: hidden;
           position: relative;
           text-align: center;
-          padding-bottom: 40px;
         }
         .cake-emoji {
           font-size: 72px;
