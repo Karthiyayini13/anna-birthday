@@ -195,20 +195,20 @@ export default function BirthdayAnne() {
     setTimeout(() => setRevealed(true), 500);
   };
 
-const audioRef = useRef<any>(null);
-  // const rootRef = useRef(null);
+// const audioRef = useRef<any>(null);
+//   // const rootRef = useRef(null);
 
-useEffect(() => {
-  const handleFirstClick = () => {
-    if (audioRef.current) {
-      audioRef.current.play().catch((e) => console.log("Play prevented"));
-    }
-    document.removeEventListener("click", handleFirstClick);
-  };
+// useEffect(() => {
+//   const handleFirstClick = () => {
+//     if (audioRef.current) {
+//       audioRef.current.play().catch((e) => console.log("Play prevented"));
+//     }
+//     document.removeEventListener("click", handleFirstClick);
+//   };
 
-  document.addEventListener("click", handleFirstClick);
-  return () => document.removeEventListener("click", handleFirstClick);
-}, []);
+//   document.addEventListener("click", handleFirstClick);
+//   return () => document.removeEventListener("click", handleFirstClick);
+// }, []);
   return (
     <>
       {/* Global styles injected via style tag */}
@@ -306,7 +306,7 @@ useEffect(() => {
 
       <div className="bday-root" ref={rootRef}>
         {/* Background Music - Auto-playing and Hidden */}
-        <audio
+        {/* <audio
           ref={audioRef} // ✅ Add ref
           className="song"
           autoPlay
@@ -316,7 +316,7 @@ useEffect(() => {
         >
           <source src="/music.mp3" type="audio/mpeg" />
           Your browser does not support the audio element.
-        </audio>
+        </audio> */}
 
         {/* ── Balloons ── */}
         {balloons.map((b) => (
