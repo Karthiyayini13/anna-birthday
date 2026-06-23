@@ -569,7 +569,7 @@ export default function BirthdayAnne() {
               }}
             >
               <span style={{ color: "#ffd700", fontWeight: 900 }}>
-                Very Very Happiest Best Anna!
+                Very Very Happiest Birthday Anna!
               </span>{" "}
               🌟
               <br />
@@ -580,7 +580,7 @@ export default function BirthdayAnne() {
               apram vituruven tha. 😄
               <br />
               <br />
-              Un alavuku yaarum anna ndrathula yaarum{" "}
+              Un alavuku yaarum En mela  thangachi nu {" "}
               <span style={{ color: "#ffd700", fontWeight: 900 }}>
                 paasamah
               </span>{" "}
@@ -617,7 +617,7 @@ export default function BirthdayAnne() {
               </span>{" "}
               velia yaartaiumeh solatha including amma appa enta kooda.{" "}
               <span style={{ color: "#ff79c6", fontWeight: 900 }}>
-                Jeyichutu saathichutu pesu
+                Jeyichutu, saathichutu pesu
               </span>{" "}
               — atha epovumeh nallathu! 🏆
               <br />
@@ -625,7 +625,7 @@ export default function BirthdayAnne() {
               <span style={{ color: "#ffd700", fontWeight: 900 }}>
                 Takkunu aluguratha maathiko.
               </span>{" "}
-              Yaaru pesalana enaku enna nu mindset ku vaa. Na pesa maten nu lam
+              Yaaru pesalana enaku enna ndra mindset ku vaa. Na pesa maten nu lam
               solla maten, but{" "}
               <span style={{ color: "#ff79c6", fontWeight: 900 }}>
                 avanuku pidikathatha mostly panna maten.
@@ -638,7 +638,7 @@ export default function BirthdayAnne() {
               <span style={{ color: "#ffd700", fontWeight: 900 }}>
                 contact la iruka try panren.
               </span>{" "}
-              Unaku ethachum theva kandipa{" "}
+              Unaku ethachum thevana kandipa{" "}
               <span style={{ color: "#ff79c6", fontWeight: 900 }}>
                 enta kelu
               </span>{" "}
@@ -646,12 +646,12 @@ export default function BirthdayAnne() {
               <br />
               <br />
               <span style={{ color: "#ffd700", fontWeight: 900 }}>
-                New year resolution edukamah konjam change ku Birthday
+                New year resolution eduthuruka mata so konjam change ku Birthday
                 Resolution edu!
               </span>{" "}
               🎯 Epovumeh{" "}
               <span style={{ color: "#ff79c6", fontWeight: 900 }}>
-                happy ah iruku!
+                happy ah iru Annaneh!
               </span>
               <br />
               <br />
@@ -663,7 +663,7 @@ export default function BirthdayAnne() {
               Adjust paniko! 🙏
               <br />
               <br />
-              Thanks for everything. Enakaga neraiya selavu panita irunthalum —
+              Thanks for everything. Enakaga neraiya panita irunthalum —
               naanum unaku panna try panren.
               <br />
               <br />
@@ -683,7 +683,7 @@ export default function BirthdayAnne() {
                 textAlign: "center",
               }}
             >
-              💗 Thanks for being with me 💜 Happy Birthday again, Anna! 🎂✨ 💗
+              💗 Thanks for being with me 💜 Happy Birthday again, Anand Anna! 🎂✨ 💗
             </div>
           </div>
         )}
